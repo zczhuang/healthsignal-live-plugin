@@ -1,5 +1,6 @@
 {
   "name": "healthsignal-live",
+  "displayName": "HealthSignal Live",
   "version": "2.0.0",
   "description": "Research U.S. hospitals and health systems with dated public records. Compare beds, quality measures and service volumes, trace affiliations, and find nearby care organizations.",
   "author": {
