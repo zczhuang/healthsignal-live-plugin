@@ -8,7 +8,6 @@
   "homepage": "https://healthsignal-mcp.vercel.app/directory.html",
   "repository": "https://github.com/zczhuang/healthsignal-live-plugin",
   "license": "Proprietary",
-  "privacyPolicyUrl": "https://healthsignal-mcp.vercel.app/privacy.html",
   "mcpServers": {
     "healthsignal-live": {
       "type": "http",
